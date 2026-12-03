@@ -13,6 +13,10 @@ The truth (136 characters, under the 200-character cap): the weekly
 screen-time report is not a wake-up call, it is a receipt -- and the
 sting is the second half, admitting the reader will waste the same
 hours again tomorrow. One sentence, plain words, no advice.
+
+Revision note: after writing the entry, the program reads it back and
+asserts it matches the line exactly, so a truncated or altered write
+fails loudly instead of submitting a different entry than reviewed.
 """
 
 import os
